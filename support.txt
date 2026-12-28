@@ -1,0 +1,48 @@
+Folio - English Vocabulary
+Support / Поддержка
+
+Email: thesunfalle@gmail.com
+Developer: Vlad Yarmakovich
+
+For app issues, questions or suggestions, email us in English or Russian.
+For a bug report, include the iOS and Folio versions and the steps to
+reproduce the problem. Do not send passwords, codes or personal notes.
+
+По вопросам работы приложения пишите на русском или английском.
+Если произошла ошибка, укажите версии iOS и Folio и опишите свои действия.
+Не отправляйте пароли, коды входа или содержимое личного словаря.
+
+Privacy and account deletion / Конфиденциальность и удаление аккаунта
+https://thesunfalle-dev.github.io/folio-legal/
+https://thesunfalle-dev.github.io/folio-legal/#delete-account
+
+Dictionary credits / Источники словаря
+
+The adapted English-Russian dictionary and Folio's additions to it are
+available under Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+The license covers dictionary data. It does not cover private notebook
+entries, the Folio application code or the interface artwork.
+
+Russian Wiktionary contributors, 2 December 2026 dump, extracted by
+Kaikki using Wiktextract on 18 December 2026. Folio selected and edited
+entries, added examples and indexed the data.
+https://kaikki.org/ruwiktionary/Английский/index.html
+https://ru.wiktionary.org/
+
+FreeDict English-Russian, 7 December 2026. © 2002-2026 Wiktionary
+contributors and © 2014-2026 Karl Bartel (WikDict), via DBnary.
+Folio selected, grouped and edited translations and added examples.
+https://download.freedict.org/generated/eng-rus/
+https://www.wikdict.com/
+https://doi.org/10.3233/SW-140147
+
+For Wiktionary author credits, open the relevant entry and its history.
+Replace WORD with the headword, using underscores for spaces.
+https://ru.wiktionary.org/wiki/WORD
+https://en.wiktionary.org/wiki/WORD
+
+OpenRussian contributors, archived dictionary data. Folio reversed
+selected translations, edited them and added examples.
+https://github.com/Badestrand/russian-dictionary
+https://en.openrussian.org/dictionary-data
